@@ -36,7 +36,7 @@ function Projects() {
       highlights: ["Built Django modules, models and APIs", "Resolved production issues across the SDLC", "Automated Raspberry Pi and hardware test scenarios"],
     },
     {
-      period: "May 2018 — Aug 2019",
+      period: "May 2018 — Jan 2019",
       company: "Livewire Technologies",
       title: "Traffic & Vision Systems",
       tech: ["Python", "Embedded Systems", "Real-time Monitoring"],
