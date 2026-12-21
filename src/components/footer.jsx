@@ -4,7 +4,7 @@ function Footer() {
   return (
     <footer className="footer">
       <p>
-        © 2026 Ramireddy Manikanteswar Reddy
+        © 2026 R Manikanteswar Reddy
       </p>
     </footer>
   );
