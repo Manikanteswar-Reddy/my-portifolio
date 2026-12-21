@@ -44,7 +44,7 @@ function Contact() {
         <div className="contact-card">
           <h3>🐙 GitHub</h3>
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/Manikanteswar-Reddy"
             target="_blank"
             rel="noreferrer"
           >
