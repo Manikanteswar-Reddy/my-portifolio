@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import profilePic from "../assets/profile.jpg";
-import "../styles/Navbar.css";
+import "../styles/navbar.css";
 
 function Navbar() {
   return (
