@@ -48,7 +48,7 @@ function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            github.com/yourusername
+            github.com/Manikanteswar-Reddy
           </a>
         </div>
       </div>
