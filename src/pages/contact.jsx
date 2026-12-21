@@ -42,7 +42,7 @@ function Contact() {
           <a href="https://github.com/Manikanteswar-Reddy" target="_blank" rel="noreferrer">
             <Code2 size={19} /> GitHub <span>↗</span>
           </a>
-          <a href="https://www.linkedin.com/in/manikanteswarreddy" target="_blank" rel="noreferrer">
+          <a href="https://www.linkedin.com/in/manikanteswar-reddy-ramireddy-30a689262/" target="_blank" rel="noreferrer">
             <BriefcaseBusiness size={19} /> LinkedIn <span>↗</span>
           </a>
         </div>
