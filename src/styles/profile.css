@@ -72,3 +72,21 @@
 .career-section p {
   line-height: 1.8;
 }
+
+@media (max-width: 600px) {
+  .profile-container {
+    padding: 20px 8px;
+  }
+
+  .hero-section h2 {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  }
+
+  .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .career-section {
+    padding: 24px 20px;
+  }
+}

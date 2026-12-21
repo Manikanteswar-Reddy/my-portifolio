@@ -54,3 +54,17 @@
   margin-bottom: 8px;
   color: #475569;
 }
+
+@media (max-width: 600px) {
+  .projects-container {
+    padding: 20px 8px;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+
+  .tech {
+    overflow-wrap: anywhere;
+  }
+}

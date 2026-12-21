@@ -61,14 +61,26 @@ header {
     gap: 10px;
   }
 
-  .navbar ul {
-    flex-direction: column;
-    gap: 15px;
+  .header-left h1 {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+  }
+
+  .header-left p {
+    font-size: 1rem;
     text-align: center;
   }
 
+  .navbar ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+    margin: 0;
+    padding: 10px 12px;
+  }
+
   .profile-pic {
-    width: 140px;
-    height: 140px;
+    width: 120px;
+    height: 120px;
   }
 }

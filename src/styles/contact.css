@@ -55,3 +55,17 @@
 .contact-card a:hover {
   color: #38bdf8;
 }
+
+@media (max-width: 600px) {
+  .contact-container {
+    padding: 24px 8px;
+  }
+
+  .contact-header h2 {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  }
+
+  .contact-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
