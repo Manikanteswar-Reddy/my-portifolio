@@ -5,6 +5,7 @@ import {
   Braces,
   Cloud,
   Database,
+  ShieldCheck,
   Sparkles,
   Terminal,
 } from "lucide-react";
@@ -59,7 +60,7 @@ function Profile() {
           <h2 id="capabilities">One stack. End to end.</h2>
         </div>
         <div className="capability-grid">
-          <article className="capability-card featured">
+          <article className="capability-card">
             <div className="card-icon"><Braces size={22} /></div>
             <p className="card-label">Frontend</p>
             <h3>Interfaces that feel effortless</h3>
@@ -87,12 +88,19 @@ function Profile() {
             <p>Dockerized workflows, CI/CD pipelines and cloud-ready application delivery.</p>
             <div className="tag-row"><span>Docker</span><span>CI/CD</span><span>Cloud</span></div>
           </article>
-          <article className="capability-card ai-card">
+          <article className="capability-card">
             <div className="card-icon"><Sparkles size={22} /></div>
             <p className="card-label">AI</p>
             <h3>Smarter product experiences</h3>
             <p>Generative AI and intelligent automation designed around real business outcomes.</p>
             <div className="tag-row"><span>Generative AI</span><span>ML</span><span>Automation</span></div>
+          </article>
+          <article className="capability-card">
+            <div className="card-icon"><ShieldCheck size={22} /></div>
+            <p className="card-label">Quality</p>
+            <h3>Reliable by design</h3>
+            <p>Automated testing, clear standards and maintainable code keep products dependable as they grow.</p>
+            <div className="tag-row"><span>Testing</span><span>Code Quality</span><span>Maintainability</span></div>
           </article>
         </div>
       </section>
