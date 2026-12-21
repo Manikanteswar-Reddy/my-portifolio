@@ -133,13 +133,14 @@
   .navbar {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     justify-self: stretch;
   }
 
   .navbar a {
-    padding: 8px 4px;
+    padding: 8px 2px;
     text-align: center;
     white-space: nowrap;
+    font-size: 11px;
   }
 }

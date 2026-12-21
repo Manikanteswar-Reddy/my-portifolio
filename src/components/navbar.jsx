@@ -18,6 +18,7 @@ function Navbar() {
         <nav className="navbar" aria-label="Main navigation">
           <NavLink to="/profile">Profile</NavLink>
           <NavLink to="/projects">Experience</NavLink>
+          <NavLink to="/skills">Skills</NavLink>
           <NavLink to="/contact">Contact</NavLink>
         </nav>
 

@@ -56,7 +56,7 @@ function Profile() {
 
       <section className="capability-section" aria-labelledby="capabilities">
         <div className="section-heading">
-          <p>01 / Expertise</p>
+          <p>Expertise</p>
           <h2 id="capabilities">One stack. End to end.</h2>
         </div>
         <div className="capability-grid">
