@@ -107,15 +107,6 @@
     grid-template-columns: 1fr auto;
   }
 
-  .brand span {
-  margin-top: 3px;
-  color: var(--muted);
-  font-size: 11px;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-  } 
-
-  .brand span,
   .nav-socials {
     display: none;
   }
