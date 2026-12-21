@@ -2,39 +2,54 @@ import "../styles/skills.css";
 
 const skillGroups = [
   {
-    title: "Backend development",
-    description: "Python frameworks for building maintainable web applications and services.",
+    title: "Backend engineering",
+    description: "Python and frameworks for building maintainable web applications and services.",
     skills: ["Python", "Django", "Flask", "FastAPI", "Django REST Framework"],
   },
   {
+    title: "APIs & ORMs",
+    description: "API design, documentation, and ORM-based database integration.",
+    skills: ["RESTful APIs", "SQLAlchemy", "Django ORM", "Swagger", "OpenAPI"],
+  },
+  {
+    title: "Databases",
+    description: "Relational, document, analytical, and time-series data platforms.",
+    skills: ["SQL", "MySQL", "SQL Server", "PostgreSQL", "MongoDB", "Snowflake", "InfluxDB"],
+  },
+  {
+    title: "Database tools",
+    description: "Tools for database development and administration.",
+    skills: ["MySQL Workbench", "SQL Server Management Studio (SSMS)"],
+  },
+  {
+    title: "Frontend & templates",
+    description: "Web technologies for responsive interfaces and server-rendered pages.",
+    skills: ["HTML5", "CSS3", "JavaScript", "React.js", "jQuery", "Jinja2"],
+  },
+  {
     title: "Data & visualization",
-    description: "Libraries for working with data, analysis, and clear visualizations.",
+    description: "Python libraries for data processing, analysis, and visualization.",
     skills: ["NumPy", "Pandas", "Matplotlib"],
   },
   {
-    title: "Testing",
-    description: "Tools for validating behavior and keeping applications reliable.",
-    skills: ["unittest", "pytest"],
+    title: "Testing & automation",
+    description: "Testing frameworks for application quality and workflow automation.",
+    skills: ["unittest", "pytest", "Robot Framework"],
   },
   {
-    title: "Frontend development",
-    description: "Core web technologies for building responsive user interfaces.",
-    skills: ["HTML", "CSS", "JavaScript", "React"],
+    title: "Development & delivery",
+    description: "Tools and practices for collaboration, source control, and delivery.",
+    skills: ["Postman", "Git", "Jira", "Phabricator", "Azure DevOps", "CI/CD"],
   },
   {
-    title: "APIs & databases",
-    description: "API design, data access, and relational and document databases.",
-    skills: ["REST APIs", "SQL", "SQLAlchemy", "Snowflake", "PostgreSQL", "MongoDB"],
+    title: "Cloud & orchestration",
+    description: "Cloud platforms, containerization, event streaming, and workflow orchestration.",
+    skills: ["Docker", "Kubernetes", "Azure", "AWS", "Kafka", "Apache Airflow"],
   },
   {
-    title: "Tools & delivery",
-    description: "Tools for API workflows, version control, and team collaboration.",
-    skills: ["Postman", "Git", "Jira", "Azure DevOps"],
-  },
-  {
-    title: "AI & generative AI",
-    description: "Knowledge of modern AI patterns for retrieval and tool-using systems.",
-    skills: ["LLMs", "RAG", "AI agents"],
+    title: "AI & AI-assisted development",
+    description: "LLMs, RAG, and agents, plus AI-assisted code generation, debugging, refactoring, reviews, documentation, and test creation.",
+    skills: ["LLMs", "RAG", "AI agents", "AI coding assistants"],
   },
 ];
 
@@ -42,13 +57,13 @@ function Skills() {
   return (
     <div className="page-shell skills-page">
       <header className="skills-header">
-        <p className="skills-kicker"></p>
+        <p className="skills-kicker">Skills</p>
         <h1>
           My technical <em>toolkit.</em>
         </h1>
         <p>
-          Technologies and tools I use across application development, data,
-          testing, delivery, and AI.
+          A practical toolkit spanning Python backend engineering, data,
+          testing, cloud delivery, and AI-assisted development.
         </p>
       </header>
 
