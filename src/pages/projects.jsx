@@ -1,4 +1,4 @@
-import "../styles/Projects.css";
+import "../styles/projects.css";
 
 function Projects() {
   return (
