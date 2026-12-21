@@ -1,31 +1,24 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Navbar from "./components/navbar";
+import Footer from "./components/footer";
 
-import Profile from "./pages/Profile";
-import Projects from "./pages/Projects";
-import Contact from "./pages/Contact";
+import Profile from "./pages/profile";
+import Projects from "./pages/projects";
+import Contact from "./pages/contact";
+
 import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter>
-      <div className="app-container">
-        <Navbar />
+    <>
+      <Navbar />
 
-        <main className="main-content">
-          <Routes>
-            <Route path="/" element={<Profile />} />
-            <Route path="/profile" element={<Profile />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/contact" element={<Contact />} />
-          </Routes>
-        </main>
+      <Profile />
+      <Projects />
+      <Contact />
 
-        <Footer />
-      </div>
-    </BrowserRouter>
+      <Footer />
+    </>
   );
 }
 
