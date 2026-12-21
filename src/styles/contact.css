@@ -1,71 +1,178 @@
-.contact-container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 40px 20px;
+.contact-page {
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 52px 0 36px;
 }
 
-.contact-header {
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-.contact-header h2 {
-  font-size: 2.5rem;
-  color: #0f172a;
-  margin-bottom: 5px;
-}
-
-.contact-header p {
-  color: #475569;
-  font-size: 1.1rem;
-  line-height: 1.8;
-}
-
-.contact-content {
+.contact-main {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
+  grid-template-columns: 1fr 0.78fr;
+  align-items: center;
+  gap: 88px;
+  min-height: 440px;
+  padding: 48px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(84, 166, 255, 0.11), transparent 16rem),
+    linear-gradient(145deg, rgba(18, 35, 58, 0.92), rgba(10, 21, 38, 0.92));
 }
 
-.contact-card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-  transition: all 0.3s ease;
+.contact-copy h1 {
+  margin: 0 0 20px;
+  color: #edf5ff;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -4.5px;
 }
 
-.contact-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+.contact-copy h1 em {
+  color: #78b5ff;
+  font-style: normal;
 }
 
-.contact-card h3 {
-  color: #0f172a;
-  margin-bottom: 10px;
+.contact-copy > p:not(.eyebrow) {
+  max-width: 520px;
+  margin: 0 0 28px;
+  color: #99aac0;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
-.contact-card p,
-.contact-card a {
-  color: #475569;
+.contact-details {
+  border-top: 1px solid var(--line);
+}
+
+.contact-row {
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
   text-decoration: none;
+  transition: 0.2s ease;
+}
+
+a.contact-row:hover {
+  padding-left: 8px;
+  color: #78b5ff;
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: #78b5ff;
+}
+
+.contact-row div:last-child {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+.contact-row span {
+  color: #71869f;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-row strong {
+  color: #ccd9e7;
+  font-size: 14px;
   word-break: break-word;
 }
 
-.contact-card a:hover {
-  color: #38bdf8;
+.social-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 8px 0;
+}
+
+.social-section > p {
+  color: #71869f;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.social-section > div {
+  display: flex;
+  gap: 10px;
+}
+
+.social-section a {
+  min-width: 150px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: #b8c7d8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.social-section a span {
+  margin-left: auto;
+  color: #71869f;
+}
+
+.social-section a:hover {
+  border-color: rgba(84, 166, 255, 0.42);
+  color: #78b5ff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .contact-main {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
 }
 
 @media (max-width: 600px) {
-  .contact-container {
-    padding: 24px 8px;
+  .contact-page {
+    justify-content: flex-start;
+    padding-top: 24px;
   }
-
-  .contact-header h2 {
-    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  .contact-main {
+    min-height: auto;
+    padding: 28px 20px;
   }
-
-  .contact-content {
-    grid-template-columns: minmax(0, 1fr);
+  .contact-copy h1 {
+    font-size: clamp(42px, 14vw, 58px);
+    letter-spacing: -3px;
+  }
+  .contact-copy > p:not(.eyebrow) {
+    font-size: 15px;
+  }
+  .social-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .social-section > div {
+    width: 100%;
+    flex-direction: column;
+  }
+  .social-section a {
+    width: 100%;
   }
 }

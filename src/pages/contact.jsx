@@ -1,57 +1,52 @@
 import "../styles/contact.css";
+import { Code2, BriefcaseBusiness, Mail, MapPin, Phone, Send } from "lucide-react";
 
 function Contact() {
   return (
-    <div className="contact-container">
-      <div className="contact-header">
-        <h2>Let's Connect</h2>
-
-        <p>
-          I'm always interested in discussing new opportunities,
-          backend development projects, AI solutions, cloud
-          technologies, and innovative ideas. Feel free to reach
-          out if you'd like to collaborate or simply have a chat.
-        </p>
-      </div>
-
-      <div className="contact-content">
-        <div className="contact-card">
-          <h3>📧 Email</h3>
-          <p>manikanteswarreddy1@gmail.com</p>
-        </div>
-
-        <div className="contact-card">
-          <h3>📱 Phone</h3>
-          <p>+91 81069 27824</p>
-        </div>
-
-        <div className="contact-card">
-          <h3>📍 Location</h3>
-          <p>Hyderabad, Telangana, India</p>
-        </div>
-
-        <div className="contact-card">
-          <h3>💼 LinkedIn</h3>
+    <div className="page-shell contact-page">
+      <section className="contact-main">
+        <div className="contact-copy">
+          <p className="eyebrow"><span /> Start a conversation</p>
+          <h1>Have a challenge?<br /><em>Let&apos;s solve it.</em></h1>
+          <p>
+            Open to full-stack products, backend engineering, cloud
+            deployment and intelligent AI integrations.
+          </p>
           <a
-            href="https://linkedin.com/in/yourprofile"
-            target="_blank"
-            rel="noreferrer"
+            className="primary-button"
+            href="mailto:manikanteswarreddy1@gmail.com?subject=Portfolio%20Inquiry"
           >
-            linkedin.com/in/yourprofile
+            Send an email <Send size={18} />
           </a>
         </div>
 
-        <div className="contact-card">
-          <h3>🐙 GitHub</h3>
-          <a
-            href="https://github.com/Manikanteswar-Reddy"
-            target="_blank"
-            rel="noreferrer"
-          >
-            github.com/Manikanteswar-Reddy
+        <div className="contact-details">
+          <a href="mailto:manikanteswarreddy1@gmail.com" className="contact-row">
+            <div className="contact-icon"><Mail size={20} /></div>
+            <div><span>Email</span><strong>manikanteswarreddy1@gmail.com</strong></div>
+          </a>
+          <a href="tel:+918106927824" className="contact-row">
+            <div className="contact-icon"><Phone size={20} /></div>
+            <div><span>Phone</span><strong>+91 81069 27824</strong></div>
+          </a>
+          <div className="contact-row">
+            <div className="contact-icon"><MapPin size={20} /></div>
+            <div><span>Location</span><strong>Hyderabad, Telangana, India</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="social-section">
+        <p>Find me online</p>
+        <div>
+          <a href="https://github.com/Manikanteswar-Reddy" target="_blank" rel="noreferrer">
+            <Code2 size={19} /> GitHub <span>↗</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+            <BriefcaseBusiness size={19} /> LinkedIn <span>↗</span>
           </a>
         </div>
-      </div>
+      </section>
     </div>
   );
 }

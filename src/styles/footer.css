@@ -1,6 +1,25 @@
 .footer {
-  background-color: #0f172a;
-  color: white;
-  text-align: center;
-  padding: 15px;
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  color: #71849c;
+  font-size: 12px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    width: calc(100% - 24px);
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+  }
 }

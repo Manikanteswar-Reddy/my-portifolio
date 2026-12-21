@@ -1,8 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #dce7f5;
+  background: #08111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --navy-950: #08111f;
+  --navy-900: #0d1929;
+  --navy-850: #112039;
+  --blue: #54a6ff;
+  --cyan: #66d9e8;
+  --text: #dce7f5;
+  --muted: #91a4bc;
+  --line: rgba(148, 180, 216, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
 html,
 body,
 #root {
-  height: 100%;
+  min-height: 100%;
   margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(45, 126, 203, 0.12), transparent 24rem),
+    radial-gradient(circle at 8% 72%, rgba(79, 205, 190, 0.06), transparent 22rem),
+    var(--navy-950);
+}
+
+button,
+a {
+  font: inherit;
 }
 
 .app-container {
@@ -13,7 +47,25 @@ body,
 
 .main-content {
   flex: 1;
-  padding: 20px;
+  width: 100%;
+  padding: 24px;
+}
+
+.page-shell {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  animation: page-in 0.45s ease-out;
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (max-width: 600px) {
